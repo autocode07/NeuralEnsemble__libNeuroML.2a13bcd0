@@ -1,0 +1,7 @@
+wheel
+generateds >= 2.20a; python_version >= '3.0'
+cython
+flake8
+pytest
+numpy
+black ; python_version >= '3.0'
